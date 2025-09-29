@@ -1,0 +1,141 @@
+.cart-modal__overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cart-modal {
+  background: #fff;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  padding: 2rem 2.2rem 1.2rem 2.2rem;
+  min-width: 320px;
+  max-width: 95vw;
+  width: 400px;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-modal h2 {
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+  font-size: 1.4rem;
+  color: #842900;
+  text-align: center;
+}
+
+.cart-modal__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem 0;
+}
+
+.cart-modal__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding: 0.7rem 0;
+}
+
+.cart-modal__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cart-modal__name {
+  font-weight: 600;
+  color: #222;
+}
+
+.cart-modal__price {
+  color: #842900;
+  font-size: 1.05rem;
+}
+
+.cart-modal__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-modal__controls input[type="number"] {
+  width: 2.5rem;
+  padding: 0.2rem;
+  border-radius: 0.3rem;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+.cart-modal__controls button {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #842900;
+  transition: color 0.2s;
+}
+.cart-modal__controls button:hover {
+  color: #c44a00;
+}
+
+.cart-modal__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.7rem;
+  margin-top: 1.2rem;
+}
+
+.cart-modal__total {
+  font-size: 1.15rem;
+  color: #222;
+}
+
+.cart-modal__actions {
+  display: flex;
+  gap: 0.7rem;
+}
+
+.cart-modal__close {
+  background: #eee;
+  color: #842900;
+  border: none;
+  border-radius: 1.2rem;
+  padding: 0.5rem 1.2rem;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.cart-modal__order {
+  background: #842900;
+  color: #fff;
+  border: none;
+  border-radius: 1.2rem;
+  padding: 0.5rem 1.2rem;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cart-modal__order:disabled {
+  background: #ccc;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+  .cart-modal {
+    padding: 1rem 0.5rem 0.7rem 0.5rem;
+    width: 98vw;
+    min-width: unset;
+  }
+}

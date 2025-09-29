@@ -1,0 +1,47 @@
+.header {
+  width: 100%;
+  background: #842900;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  box-sizing: border-box;
+}
+
+.header__title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin: 0;
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+
+.header__cart {
+  display: flex;
+  align-items: center;
+  background: #4a1800;
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.5rem 1.1rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  gap: 0.5rem;
+}
+
+.header__cart-icon {
+  font-size: 1.2rem;
+}
+
+.header__cart-badge {
+  background: #c44a00;
+  color: #fff;
+  border-radius: 50%;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.95rem;
+  margin-left: 0.5rem;
+  font-weight: bold;
+  display: inline-block;
+}
